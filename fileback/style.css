@@ -26,7 +26,7 @@ h1 { font-size: clamp(1.8rem, 5vw, 2.3rem); line-height: 1.2; margin-bottom: 6px
 h2 { font-size: 1.1rem; margin: 28px 0 6px; }
 p, li { color: var(--text-muted); }
 p + p, p + ul, ul + p { margin-top: 10px; }
-ul { padding-left: 22px; }
+ul, ol { padding-left: 22px; }
 li + li { margin-top: 4px; }
 strong { color: var(--text); font-weight: 600; }
 .updated { margin-bottom: 8px; }
